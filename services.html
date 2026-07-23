@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Services - UI/UX Design, Frontend Development, Animation, Web Performance">
+    <meta name="keywords" content="Services, Design Services, Development, Web Design">
+    
+    <title>Services - Muneeb Niaz</title>
+    
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Luxury Loader -->
+    <div class="luxury-loader" id="luxuryLoader">
+        <div class="loader-content">
+            <div class="loader-circle">
+                <div class="loader-dot"></div>
+            </div>
+            <p class="loader-text">Loading</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">MN.</a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link active">Services</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-cta">
+                <button class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <a href="contact.html" class="btn btn-primary">Let's Talk</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- Services Hero -->
+    <section class="services-hero">
+        <div class="hero-background">
+            <div class="glow-blur" id="glowBlur"></div>
+        </div>
+        <div class="container">
+            <h1 class="page-title">Services</h1>
+            <p class="page-subtitle">Comprehensive solutions for your digital vision</p>
+        </div>
+    </section>
+
+    <!-- Main Services -->
+    <section class="main-services">
+        <div class="container">
+            <div class="services-list">
+                <!-- UI/UX Design -->
+                <div class="service-detail">
+                    <div class="service-header">
+                        <div class="service-icon-large">🎨</div>
+                        <h2>UI/UX Design</h2>
+                    </div>
+                    <div class="service-body">
+                        <p>I create beautiful, intuitive interfaces that users love. From concept to high-fidelity design, I ensure every pixel serves a purpose.</p>
+                        <h4>What's Included:</h4>
+                        <ul class="service-features">
+                            <li>User Research & Analysis</li>
+                            <li>Wireframing & Prototyping</li>
+                            <li>Visual Design & Branding</li>
+                            <li>Design System Creation</li>
+                            <li>Usability Testing</li>
+                            <li>Design Handoff & Documentation</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-label">Starting from</span>
+                            <span class="price-amount">$3,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frontend Development -->
+                <div class="service-detail">
+                    <div class="service-header">
+                        <div class="service-icon-large">⚡</div>
+                        <h2>Frontend Development</h2>
+                    </div>
+                    <div class="service-body">
+                        <p>Building performant, accessible web applications with modern technologies and best practices.</p>
+                        <h4>What's Included:</h4>
+                        <ul class="service-features">
+                            <li>HTML5 & CSS3 Development</li>
+                            <li>JavaScript & React Development</li>
+                            <li>Responsive Design Implementation</li>
+                            <li>API Integration</li>
+                            <li>Performance Optimization</li>
+                            <li>Cross-browser Testing</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-label">Starting from</span>
+                            <span class="price-amount">$2,500</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Animation & Interaction -->
+                <div class="service-detail">
+                    <div class="service-header">
+                        <div class="service-icon-large">🎬</div>
+                        <h2>Animation & Interaction Design</h2>
+                    </div>
+                    <div class="service-body">
+                        <p>Bringing designs to life with smooth, engaging animations and micro-interactions using GSAP and Three.js.</p>
+                        <h4>What's Included:</h4>
+                        <ul class="service-features">
+                            <li>GSAP Animations</li>
+                            <li>Scroll Animations & Effects</li>
+                            <li>3D Web Experiences</li>
+                            <li>Custom Cursors & Interactions</li>
+                            <li>Micro-interactions Design</li>
+                            <li>Performance-optimized Animation</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-label">Starting from</span>
+                            <span class="price-amount">$2,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Responsive Design -->
+                <div class="service-detail">
+                    <div class="service-header">
+                        <div class="service-icon-large">📱</div>
+                        <h2>Responsive & Mobile Design</h2>
+                    </div>
+                    <div class="service-body">
+                        <p>Creating perfect experiences across all devices and screen sizes, from mobile to desktop.</p>
+                        <h4>What's Included:</h4>
+                        <ul class="service-features">
+                            <li>Mobile-first Design</li>
+                            <li>Responsive Layouts</li>
+                            <li>Touch-friendly Interactions</li>
+                            <li>Native App Integration</li>
+                            <li>Progressive Enhancement</li>
+                            <li>Device Testing & QA</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-label">Starting from</span>
+                            <span class="price-amount">$1,500</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Performance -->
+                <div class="service-detail">
+                    <div class="service-header">
+                        <div class="service-icon-large">⚙️</div>
+                        <h2>Web Performance Optimization</h2>
+                    </div>
+                    <div class="service-body">
+                        <p>Optimizing websites for speed, accessibility, and SEO to ensure maximum reach and engagement.</p>
+                        <h4>What's Included:</h4>
+                        <ul class="service-features">
+                            <li>Performance Auditing</li>
+                            <li>Speed Optimization</li>
+                            <li>Accessibility (WCAG) Implementation</li>
+                            <li>SEO Optimization</li>
+                            <li>Lighthouse Improvement</li>
+                            <li>Continuous Monitoring</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-label">Starting from</span>
+                            <span class="price-amount">$1,200</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UX Consulting -->
+                <div class="service-detail">
+                    <div class="service-header">
+                        <div class="service-icon-large">🎯</div>
+                        <h2>UX Consulting & Strategy</h2>
+                    </div>
+                    <div class="service-body">
+                        <p>Strategic guidance for digital product excellence, helping teams achieve their vision with proven methodologies.</p>
+                        <h4>What's Included:</h4>
+                        <ul class="service-features">
+                            <li>UX Strategy Sessions</li>
+                            <li>Design Audits & Reviews</li>
+                            <li>Team Training & Workshops</li>
+                            <li>Design Process Optimization</li>
+                            <li>Product Roadmap Consulting</li>
+                            <li>Ongoing Advisory Support</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price-label">Starting from</span>
+                            <span class="price-amount">$2,500</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="packages-section">
+        <div class="container">
+            <h2 class="section-title">Package Options</h2>
+            <p class="section-description">Choose the package that best fits your project needs</p>
+            
+            <div class="packages-grid">
+                <div class="package-card">
+                    <h3>Starter</h3>
+                    <p class="package-desc">Perfect for small projects and quick turnarounds</p>
+                    <div class="package-price">$2,500</div>
+                    <ul class="package-features">
+                        <li>✓ 2 Design Concepts</li>
+                        <li>✓ Unlimited Revisions</li>
+                        <li>✓ Design Files</li>
+                        <li>✓ 4 Weeks Timeline</li>
+                        <li>✗ Development</li>
+                        <li>✗ Animation</li>
+                    </ul>
+                    <button class="btn btn-secondary">Get Started</button>
+                </div>
+
+                <div class="package-card featured">
+                    <div class="package-badge">Most Popular</div>
+                    <h3>Professional</h3>
+                    <p class="package-desc">Comprehensive design and development solution</p>
+                    <div class="package-price">$7,500</div>
+                    <ul class="package-features">
+                        <li>✓ 4 Design Concepts</li>
+                        <li>✓ Unlimited Revisions</li>
+                        <li>✓ Frontend Development</li>
+                        <li>✓ Responsive Design</li>
+                        <li>✓ Basic Animation</li>
+                        <li>✓ 8 Weeks Timeline</li>
+                    </ul>
+                    <button class="btn btn-primary">Get Started</button>
+                </div>
+
+                <div class="package-card">
+                    <h3>Premium</h3>
+                    <p class="package-desc">Full-featured premium experience</p>
+                    <div class="package-price">$15,000+</div>
+                    <ul class="package-features">
+                        <li>✓ Unlimited Concepts</li>
+                        <li>✓ Unlimited Revisions</li>
+                        <li>✓ Full Development</li>
+                        <li>✓ Advanced Animation</li>
+                        <li>✓ 3D Experience</li>
+                        <li>✓ Custom Timeline</li>
+                    </ul>
+                    <button class="btn btn-secondary">Let's Talk</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <h2 class="section-title">My Process</h2>
+            
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="process-number">01</div>
+                    <h3>Discovery</h3>
+                    <p>Understanding your goals, target audience, and project requirements through in-depth consultation.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="process-number">02</div>
+                    <h3>Strategy</h3>
+                    <p>Developing a comprehensive strategy and creating wireframes to establish the project foundation.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="process-number">03</div>
+                    <h3>Design</h3>
+                    <p>Creating beautiful, high-fidelity designs with attention to every detail and interaction.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="process-number">04</div>
+                    <h3>Development</h3>
+                    <p>Building performant, accessible code that brings the design to life with precision.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="process-number">05</div>
+                    <h3>Testing</h3>
+                    <p>Rigorous testing across devices and browsers to ensure perfect functionality and performance.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="process-number">06</div>
+                    <h3>Launch</h3>
+                    <p>Deploying your project and providing support to ensure a smooth launch and ongoing success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h4 class="faq-question">What's your typical project timeline?</h4>
+                    <p class="faq-answer">Most projects take 4-12 weeks depending on complexity. We'll establish a clear timeline during the discovery phase and keep you updated throughout.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4 class="faq-question">Do you offer revisions?</h4>
+                    <p class="faq-answer">Yes! All packages include unlimited revisions to ensure you're completely satisfied with the final result.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4 class="faq-question">Can you work with my existing team?</h4>
+                    <p class="faq-answer">Absolutely. I collaborate seamlessly with developers, product managers, and other stakeholders to ensure project success.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4 class="faq-question">What's your payment process?</h4>
+                    <p class="faq-answer">I require a 50% deposit to start, with the balance due upon completion. We can discuss flexible payment terms for larger projects.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4 class="faq-question">Do you offer post-launch support?</h4>
+                    <p class="faq-answer">Yes. I provide 30 days of free support after launch, with options for ongoing maintenance and updates available.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4 class="faq-question">Can you help with my existing website?</h4>
+                    <p class="faq-answer">Definitely. I offer redesigns, performance optimization, and feature additions to existing websites and applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Project?</h2>
+                <p>Let's discuss your vision and create something amazing together</p>
+                <a href="contact.html" class="btn btn-primary btn-lg magnetic">
+                    <span>Schedule a Consultation</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Muneeb Niaz</h3>
+                    <p>Premium UI/UX Designer & Frontend Engineer</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="about.html">About</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="services.html">Services</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Social</h4>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <a href="mailto:hello@muneebniaz.com">hello@muneebniaz.com</a>
+                    <a href="tel:+1234567890">+1 (234) 567-890</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Muneeb Niaz. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.0/dist/lenis.min.js"></script>
+    
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/cursor.js"></script>
+</body>
+</html>

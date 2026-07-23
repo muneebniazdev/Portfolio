@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio - See all projects and case studies from Muneeb Niaz">
+    <meta name="keywords" content="Portfolio, Projects, Case Studies, Web Design">
+    
+    <title>Portfolio - Muneeb Niaz</title>
+    
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Luxury Loader -->
+    <div class="luxury-loader" id="luxuryLoader">
+        <div class="loader-content">
+            <div class="loader-circle">
+                <div class="loader-dot"></div>
+            </div>
+            <p class="loader-text">Loading</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">MN.</a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="portfolio.html" class="nav-link active">Portfolio</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-cta">
+                <button class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <a href="contact.html" class="btn btn-primary">Let's Talk</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- Portfolio Hero -->
+    <section class="portfolio-hero">
+        <div class="hero-background">
+            <div class="glow-blur" id="glowBlur"></div>
+        </div>
+        <div class="container">
+            <h1 class="page-title">Portfolio</h1>
+            <p class="page-subtitle">Showcasing award-winning projects and case studies</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="portfolio-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="development">Development</button>
+                <button class="filter-btn" data-filter="animation">Animation</button>
+                <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-grid-section">
+        <div class="container">
+            <div class="portfolio-grid-full">
+                <!-- Project 1 -->
+                <div class="portfolio-card" data-filter="design,ecommerce">
+                    <div class="portfolio-card-image">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=600&fit=crop" alt="E-Commerce Platform">
+                        <div class="portfolio-overlay">
+                            <a href="#project1" class="view-btn">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Luxury brand e-commerce redesign with premium UX</p>
+                        <div class="portfolio-card-tags">
+                            <span>UI Design</span>
+                            <span>E-Commerce</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="portfolio-card" data-filter="design,development">
+                    <div class="portfolio-card-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop" alt="SaaS Dashboard">
+                        <div class="portfolio-overlay">
+                            <a href="#project2" class="view-btn">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card-content">
+                        <h3>SaaS Analytics Dashboard</h3>
+                        <p>Real-time analytics platform with data visualization</p>
+                        <div class="portfolio-card-tags">
+                            <span>UI Design</span>
+                            <span>Dashboard</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio-card" data-filter="design,animation">
+                    <div class="portfolio-card-image">
+                        <img src="https://images.unsplash.com/photo-1512941691920-25bda097d146?w=800&h=600&fit=crop" alt="Mobile App">
+                        <div class="portfolio-overlay">
+                            <a href="#project3" class="view-btn">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card-content">
+                        <h3>Social Commerce App</h3>
+                        <p>Innovative mobile app with smooth animations</p>
+                        <div class="portfolio-card-tags">
+                            <span>UI Design</span>
+                            <span>Animation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="portfolio-card" data-filter="development,animation">
+                    <div class="portfolio-card-image">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&h=600&fit=crop" alt="Interactive Website">
+                        <div class="portfolio-overlay">
+                            <a href="#project4" class="view-btn">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card-content">
+                        <h3>Interactive Website</h3>
+                        <p>Brand website with 3D animations and scroll effects</p>
+                        <div class="portfolio-card-tags">
+                            <span>Development</span>
+                            <span>Animation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="portfolio-card" data-filter="design,ecommerce">
+                    <div class="portfolio-card-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-adf4e565db18?w=800&h=600&fit=crop" alt="Fashion Brand">
+                        <div class="portfolio-overlay">
+                            <a href="#project5" class="view-btn">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card-content">
+                        <h3>Fashion Brand Redesign</h3>
+                        <p>Complete redesign for premium fashion brand</p>
+                        <div class="portfolio-card-tags">
+                            <span>Design</span>
+                            <span>E-Commerce</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="portfolio-card" data-filter="development">
+                    <div class="portfolio-card-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-adf4e565db18?w=800&h=600&fit=crop" alt="Booking Platform">
+                        <div class="portfolio-overlay">
+                            <a href="#project6" class="view-btn">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card-content">
+                        <h3>Booking Platform</h3>
+                        <p>Full-stack booking application with React</p>
+                        <div class="portfolio-card-tags">
+                            <span>Development</span>
+                            <span>React</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section class="case-studies">
+        <div class="container">
+            <h2 class="section-title">Featured Case Studies</h2>
+            
+            <!-- Case Study 1 -->
+            <div class="case-study" id="project1">
+                <div class="case-study-header">
+                    <h3>E-Commerce Platform Redesign</h3>
+                    <p class="case-study-subtitle">UI/UX Design | E-Commerce</p>
+                </div>
+                <div class="case-study-content">
+                    <div class="case-study-intro">
+                        <h4>Overview</h4>
+                        <p>Redesigned a luxury brand's e-commerce platform to improve user experience and increase conversion rates. The project involved comprehensive UX research, wireframing, visual design, and frontend implementation.</p>
+                    </div>
+                    <div class="case-study-metrics">
+                        <div class="metric">
+                            <span class="metric-value">45%</span>
+                            <span class="metric-label">Conversion Increase</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">3.2x</span>
+                            <span class="metric-label">Engagement Time</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">92</span>
+                            <span class="metric-label">Lighthouse Score</span>
+                        </div>
+                    </div>
+                    <div class="case-study-details">
+                        <h4>Challenges & Solution</h4>
+                        <p>The original platform had high bounce rates and low conversion. We implemented a cleaner design, improved navigation, and added interactive elements that guided users through the purchasing process.</p>
+                        <h4>Results</h4>
+                        <p>The redesign led to a 45% increase in conversion rates and won multiple design awards. The site now ranks in the top 10 for luxury e-commerce experiences.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Study 2 -->
+            <div class="case-study" id="project2">
+                <div class="case-study-header">
+                    <h3>SaaS Analytics Dashboard</h3>
+                    <p class="case-study-subtitle">Dashboard Design | Data Visualization</p>
+                </div>
+                <div class="case-study-content">
+                    <div class="case-study-intro">
+                        <h4>Overview</h4>
+                        <p>Created a comprehensive analytics dashboard for a B2B SaaS platform. Focused on making complex data accessible and actionable for different user roles.</p>
+                    </div>
+                    <div class="case-study-metrics">
+                        <div class="metric">
+                            <span class="metric-value">10</span>
+                            <span class="metric-label">Custom Components</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">50K+</span>
+                            <span class="metric-label">Daily Active Users</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">4.8★</span>
+                            <span class="metric-label">User Rating</span>
+                        </div>
+                    </div>
+                    <div class="case-study-details">
+                        <h4>Challenges & Solution</h4>
+                        <p>The main challenge was presenting complex data in an intuitive way. We designed custom data visualization components and created role-based dashboards for different user types.</p>
+                        <h4>Results</h4>
+                        <p>User satisfaction increased by 40%, and adoption of advanced features grew significantly. The dashboard became a key differentiator for the product.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Study 3 -->
+            <div class="case-study" id="project3">
+                <div class="case-study-header">
+                    <h3>Social Commerce Mobile App</h3>
+                    <p class="case-study-subtitle">Mobile UI Design | Animation</p>
+                </div>
+                <div class="case-study-content">
+                    <div class="case-study-intro">
+                        <h4>Overview</h4>
+                        <p>Designed and developed a mobile app that combines social features with e-commerce functionality. Emphasis on smooth animations and delightful micro-interactions.</p>
+                    </div>
+                    <div class="case-study-metrics">
+                        <div class="metric">
+                            <span class="metric-value">500K+</span>
+                            <span class="metric-label">Downloads</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">4.7★</span>
+                            <span class="metric-label">App Store Rating</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">28%</span>
+                            <span class="metric-label">DAU Growth</span>
+                        </div>
+                    </div>
+                    <div class="case-study-details">
+                        <h4>Challenges & Solution</h4>
+                        <p>Balancing social engagement with commerce functionality. We created seamless interactions that make shopping feel natural and fun.</p>
+                        <h4>Results</h4>
+                        <p>The app achieved 500K+ downloads in the first month and maintains a 4.7-star rating. It's now one of the top social commerce apps in its category.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Client Testimonials</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Muneeb's design and development work transformed our e-commerce platform completely. The results exceeded our expectations."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SK</div>
+                        <div>
+                            <p class="author-name">Sarah Khan</p>
+                            <p class="author-role">CEO, Luxury Brand</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Working with Muneeb on our SaaS dashboard was a game-changer. The attention to detail and user-centric approach is unmatched."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RJ</div>
+                        <div>
+                            <p class="author-name">Robert Johnson</p>
+                            <p class="author-role">Founder, Analytics Platform</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Muneeb is not just a designer/developer, he's a strategic partner. His insights helped us achieve our business goals."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MJ</div>
+                        <div>
+                            <p class="author-name">Michael Zhang</p>
+                            <p class="author-role">Product Director, Tech Startup</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Let's Create Your Next Success Story</h2>
+                <p>Ready to bring your project to life?</p>
+                <a href="contact.html" class="btn btn-primary btn-lg magnetic">
+                    <span>Start a Project</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Muneeb Niaz</h3>
+                    <p>Premium UI/UX Designer & Frontend Engineer</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="about.html">About</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="services.html">Services</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Social</h4>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <a href="mailto:hello@muneebniaz.com">hello@muneebniaz.com</a>
+                    <a href="tel:+1234567890">+1 (234) 567-890</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Muneeb Niaz. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.0/dist/lenis.min.js"></script>
+    
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/portfolio-filter.js"></script>
+    <script src="assets/js/cursor.js"></script>
+</body>
+</html>
